@@ -181,7 +181,7 @@ Diagramas em `diagramas/der/` e script de criação em [`banco/psicohub_schema.s
 - **MySQL 8** como banco de dados de referência (script em `banco/`)
 - **Git e GitHub** para versionamento
 - Editor do dossiê: `google docs`
-- Edição de vídeo: `[preencher]`
+- Edição de vídeo: `[capcute]`
 
 ## Aviso
 
