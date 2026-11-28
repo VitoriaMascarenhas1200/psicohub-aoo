@@ -126,7 +126,7 @@ Diagramas em `diagramas/der/` e script de criação em [`banco/psicohub_schema.s
 - [x] Pacotes, componentes e implantação possuem dependências coerentes
 - [x] A persistência corresponde ás classes e associações 
 - [x] A matriz de rastreabilidade não possui elementos órfãos
-- [ ] As normas retiradas foram tratadas historicamente e as atuais foram aplicadas
+- [x] As normas retiradas foram tratadas historicamente e as atuais foram aplicadas
 - [x] Os arquivos editáveis estão organizados no repositório
 - [ ] O pitch possui pelo menos dois alunos falando
 - [ ] Dossiê, diagramas e vídeo apresentam a mesma solução
@@ -166,11 +166,11 @@ Diagramas em `diagramas/der/` e script de criação em [`banco/psicohub_schema.s
 
 | Integrante | Função |
 |---|---|
-| Cauã Reis Pereira Pinto |  |
-| Filipe Araújo de Sousa |  |
-| Leandro de Jesus Teixeira Junior |  |
-| Marco Antônio Veloso Sousa |  |
-| Vitoria Alves Mascarenhas Santana |  |
+| Cauã Reis Pereira Pinto | Arquitetura do sistema e modelo de domínio |
+| Filipe Araújo de Sousa | Gravação do vídeo pitch |
+| Leandro de Jesus Teixeira Junior | Gravação do vídeo pitch |
+| Marco Antônio Veloso Sousa | Modelagem de comportamento e banco de dados |
+| Vitoria Alves Mascarenhas Santana | Coordenação do projeto, requisitos e modelagem de dados |
 
 ## Ferramentas usadas
 
