@@ -10,6 +10,8 @@ A inovação central é a **lista de espera com reencaixe automático**: quando 
 
 Este repositório contém a **modelagem** do sistema (documento, diagramas e script do banco). Não há código de aplicação, e todos os nomes, valores e datas usados nos exemplos são fictícios.
 
+**Vídeo pitch** [assistir no youtube](https://youtu.be/JrEmwhxqUGY)
+
 ## Estrutura do repositório
 
 ```
@@ -128,8 +130,8 @@ Diagramas em `diagramas/der/` e script de criação em [`banco/psicohub_schema.s
 - [x] A matriz de rastreabilidade não possui elementos órfãos
 - [x] As normas retiradas foram tratadas historicamente e as atuais foram aplicadas
 - [x] Os arquivos editáveis estão organizados no repositório
-- [ ] O pitch possui pelo menos dois alunos falando
-- [ ] Dossiê, diagramas e vídeo apresentam a mesma solução
+- [x] O pitch possui pelo menos dois alunos falando
+- [x] Dossiê, diagramas e vídeo apresentam a mesma solução
 
 
 ## Artefatos obrigatórios
@@ -160,7 +162,7 @@ Diagramas em `diagramas/der/` e script de criação em [`banco/psicohub_schema.s
 | Script do banco de dados | `banco/psicohub_schema.sql` | Pronto |
 | Plano de qualidade e normas (ISO) | Dossiê, capítulo 20 | Pronto |
 | Matriz de rastreabilidade e verificação de consistência | Dossiê, capítulo 21 | Pronto |
-| Vídeo pitch (5 minutos) | `pitch/` | Pendente |
+| Vídeo pitch (5 minutos) | `pitch/` | Pronto |
 
 ## Equipe
 
