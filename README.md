@@ -43,6 +43,9 @@ Este repositório contém a **modelagem** do sistema (documento, diagramas e scr
 ├── docs/
 │   ├── AV3 - AOO - PsicoHub.docx         # Dossiê (arquivo editável)
 │   └── AV3 - AOO - PsicoHub.pdf          # Dossiê (PDF para leitura)
+│   └── Relatório - .relatório.docx       # Relatório (PDF para leitura)
+│   └── Relatório - relatório.pdf         # Relatório (arquivo editável)
+
 └── pitch/                                # Apresentação de pitch (5 minutos)
 ```
 
@@ -115,6 +118,7 @@ Diagramas em `diagramas/der/` e script de criação em [`banco/psicohub_schema.s
 | Arquivo | O que é |
 |---|---|
 | [`docs/AV3 - AOO - PsicoHub.docx`](docs/AV3%20-%20AOO%20-%20PsicoHub.docx) | Dossiê em Word |
+| [`docs/Relatório - AOO - Relatório - AOO.docx`](docs/Relatório%20-%20AOO%20.docx) | Relatório em Word |
 | [`banco/psicohub_schema.sql`](banco/psicohub_schema.sql) | Script do banco de dados |
 | `diagramas/**/*.drawio` | Todos os diagramas, abertos no draw.io |
 
